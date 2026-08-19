@@ -1,0 +1,10 @@
+spring:
+    application:
+        name: SS6_B4
+    ai:
+        openai:
+            api-key:
+            base-url: https://openrouter.ai/api/v1
+            chat:
+                model: GPT-4o-mini
+                temperature: 0.3
